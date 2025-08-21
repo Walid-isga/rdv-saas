@@ -1,0 +1,25 @@
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+
+# Django / Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Environnements
+.env
+.env.production
+venv/
+*.log
+
+# Docker
+*.pid
+*.sock
+
+# Autres
+.DS_Store
